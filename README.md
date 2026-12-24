@@ -1,5 +1,7 @@
 # Corre, Corvo! (working name)
 
+**▶ Play here · Jogar aqui: <https://maningue-nice-studios.github.io/crow-game/>**
+
 *[Português mais abaixo.](#português)*
 
 It's four in the afternoon on Avenida Marginal in Maputo, and the crows want to land on your head. Dodge their shadows, shake them off, and fill the bins with rubbish on your way to the door. The cleaner the beach, the fewer crows come tomorrow. Clean all of it and the gulls and terns come back.
@@ -10,7 +12,7 @@ A small game by **Maningue Nice Studios**: Natu, Vivianne and Carlos. It began w
 
 ## Play
 
-Open `index.html` in a browser. Nothing to install or build. On GitHub: Settings, Pages, Deploy from a branch, `main`, folder `/ (root)`.
+[Play it online](https://maningue-nice-studios.github.io/crow-game/), or open `index.html` from a copy on your own computer. Nothing to install or build. The online game is the `main` branch, so a change pushed there goes live by itself.
 
 | | Keyboard | Phone or tablet |
 |---|---|---|
@@ -59,4 +61,4 @@ With thanks to [Cape of Good Shots](https://github.com/karischoonbee/overstrand_
 
 São quatro da tarde na Avenida Marginal, em Maputo, e os corvos querem pousar na tua cabeça. Foge das sombras, sacode os corvos e enche os caixotes de lixo a caminho da porta. Quanto mais limpa ficar a praia, menos corvos vêm amanhã. Limpa-a toda e as gaivotas e os garajaus voltam.
 
-Para jogar, abre o `index.html` no navegador. Corre com as setas ou WASD e usa o Espaço para fintar e sacudir. No telemóvel, arrasta o dedo no lado esquerdo e usa o botão redondo. As escolhas que ainda são da equipa (o nome, quem corre, o que há atrás da porta) estão no início de `js/config.js`.
+[Joga aqui](https://maningue-nice-studios.github.io/crow-game/), sem instalar nada. Corre com as setas ou WASD e usa o Espaço para fintar e sacudir. No telemóvel, arrasta o dedo no lado esquerdo e usa o botão redondo. As escolhas que ainda são da equipa (o nome, quem corre, o que há atrás da porta) estão no início de `js/config.js`.
