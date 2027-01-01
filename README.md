@@ -36,6 +36,10 @@ These are placeholders at the top of `js/config.js`:
 
 A licence has not been chosen yet either.
 
+## Counting visits
+
+Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies: how many people open the game, press play and get to the end of an afternoon. It is set up in [`visits.js`](https://github.com/maningue-nice-studios/maningue-nice-studios.github.io/blob/main/visits.js) on the studio page, and the game plays the same without it.
+
 ## For testing
 
 `js/config.js` holds every number that sets the difficulty. The rules in `js/sim.js` run without a browser, so pretend players can test them:

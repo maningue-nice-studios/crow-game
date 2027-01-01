@@ -12,6 +12,9 @@
   let demo, screen = 'title', game = store.game || SIM.newGame(1 + Math.floor(Math.random() * 1e6)), run = SIM.newRun(game), result = null;
   let clock = 0, acc = 0, last = 0, shake = 0, hintT = 0, endT = 0, told = {}, steps = 0;
 
+  // Counted by /visits.js on the studio's page, when it is there.
+  const tellVisits = what => { (window.VISITS = window.VISITS || []).push(what); };
+
   // ---------- words ----------
   function words() {
     document.documentElement.lang = lang === 'pt' ? 'pt-MZ' : 'en'; document.title = C.NAME[lang];
@@ -36,6 +39,7 @@
   }
   let howFrom = 'title';
   function startRun() {
+    tellVisits('play');
     SOUND.start(); SOUND.sleep(false); store.game = game; save();
     run = SIM.newRun(game); result = null; told = {}; acc = 0; shake = 0; endT = 0; steps = 0; DRAW.clearBits(); snap = true;
     show('run'); hud(true);
@@ -43,6 +47,7 @@
   }
   let snap = true;
   function finish() {
+    tellVisits('finish');
     const before = SIM.crowsFor(run.startLeft), tidied = run.binned + (run.end === 'home' ? run.sack.length : 0);
     const stay = run.litter.length + (run.end === 'caught' ? run.sack.length : 0);
     game = SIM.nextDay(game, run); store.game = game;
